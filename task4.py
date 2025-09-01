@@ -22,4 +22,12 @@ def robot_simulator(x, y, direction, instructions):
 
     final_direction = directions[dir_index]
     return x, y, final_direction
+print("Enter starting X coordinate:")
+x = int(input())
+print("Enter starting Y coordinate:")
+y = int(input())
+print("Enter starting direction (N, E, S, W):")
+direction = input().upper()
+print("Enter instructions (R, L, A):")
+instructions = input().upper()
     
