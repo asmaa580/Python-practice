@@ -30,4 +30,10 @@ print("Enter starting direction (N, E, S, W):")
 direction = input().upper()
 print("Enter instructions (R, L, A):")
 instructions = input().upper()
+
+final_x, final_y, final_dir = robot_simulator(x, y, direction, instructions)
+
+print(f"\nFinal Position: {{ {final_x}, {final_y} }}")
+print(f"Final Direction: {final_dir}")
+
     
