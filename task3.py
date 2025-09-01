@@ -7,3 +7,10 @@ def find_consecutive_sum(n):
             li.append(i+1)
             li.append(i+2)
             return li
+    return None
+    
+while True :   
+    print('Enter a number')
+    x=input()
+    x=int(x)
+    
