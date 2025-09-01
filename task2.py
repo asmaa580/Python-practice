@@ -20,5 +20,9 @@ for i in range(0,k):
     parts2=y.split()
     li=[int(num2) for num2 in parts2 ]
     maximum=findmax(li)
-    suming=suming+maximum*maximum     
+    suming=suming+maximum*maximum
+
+    equation=suming%m
+print(equation)    
+         
         
