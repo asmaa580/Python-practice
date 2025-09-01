@@ -4,3 +4,11 @@ parts=x.split()
 li=[int(num) for num in parts]
 k=li[0]
 m=li[1]
+
+def findmax(li):
+    maximum=li[1]
+    for i in li[2:]: :
+        if(i>maximum):
+            maximum=i
+    return maximum          
+        
