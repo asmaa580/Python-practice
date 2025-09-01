@@ -14,3 +14,8 @@ while True :
     x=input()
     x=int(x)
     
+    res=find_consecutive_sum(x)
+    if res==None:
+        print("none")
+    else:
+        print(res)
