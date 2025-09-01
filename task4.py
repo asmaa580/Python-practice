@@ -20,4 +20,6 @@ def robot_simulator(x, y, direction, instructions):
             x += dx
             y += dy
 
+    final_direction = directions[dir_index]
+    return x, y, final_direction
     
