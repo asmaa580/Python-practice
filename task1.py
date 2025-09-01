@@ -17,3 +17,8 @@ while True:
     if x.lower() == "done":
         break
     li.append(float(x))
+
+    print(li)
+y=findmin(li)
+z=findmax(li)
+print(z-y)
