@@ -8,3 +8,16 @@ def robot_simulator(x, y, direction, instructions):
         "S": (0, -1),
         "W": (-1, 0)
     }
+    dir_index = directions.index(direction)
+
+    for cmd in instructions:
+        if cmd == "R":  # Turn right
+            dir_index = (dir_index + 1) % 4
+        elif cmd == "L":  # Turn left
+            dir_index = (dir_index - 1) % 4
+        elif cmd == "A":  # Advance forward
+            dx, dy = moves[directions[dir_index]]
+            x += dx
+            y += dy
+
+    
