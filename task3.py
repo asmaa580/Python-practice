@@ -1,0 +1,9 @@
+def find_consecutive_sum(n):
+    li=[]
+    boole=0
+    for i in range (n//2):
+        if (i+1)+(i+2)+(i)==n:
+            li.append(i)
+            li.append(i+1)
+            li.append(i+2)
+            return li
