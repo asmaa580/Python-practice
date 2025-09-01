@@ -11,3 +11,9 @@ def findmax(li):
      if i>maximum:
         maximum=i
     return maximum    
+print("Enter no of values you want and press done when you are done")
+while True:
+    x = input()
+    if x.lower() == "done":
+        break
+    li.append(float(x))
